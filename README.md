@@ -4,7 +4,8 @@ A native Android home-screen launcher built with **Kotlin** and **Jetpack Compos
 
 ## Download APK
 
-Grab the ready-to-install debug APK from **[GitHub Releases](https://github.com/Drfreddy98/LiquidGlassLauncher/releases/latest)** (`LiquidGlassLauncher-v1.0.0-debug.apk`), or install via ADB.
+- **Direct Download (1.4 MB, Android 8.0+ / API 26+)**: **[LiquidGlassLauncher-v1.0.0.apk](https://github.com/Drfreddy98/LiquidGlassLauncher/raw/main/releases/LiquidGlassLauncher-v1.0.0.apk)**
+- Or browse the file inside [`releases/LiquidGlassLauncher-v1.0.0.apk`](releases/LiquidGlassLauncher-v1.0.0.apk) (R8-minified & debug-signed for immediate install).
 
 ## Features
 
